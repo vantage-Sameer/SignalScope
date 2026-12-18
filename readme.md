@@ -10,7 +10,7 @@ The project aims to bridge theoretical concepts with numerical implementation an
 
 | Module | Description | Status |
 |---|---|---|
-| Signal Studio | Signal generation and mathematical properties | Planned |
+| Signal Studio | Signal generation and mathematical properties | Implemented |
 | LTI Lab | LTI systems and convolution | Planned |
 | Fourier Lab | Fourier series and Fourier transforms | Planned |
 | Sampling Lab | Sampling, aliasing and reconstruction | Planned |
