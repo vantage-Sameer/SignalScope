@@ -10,11 +10,26 @@ The project aims to bridge theoretical concepts with numerical implementation an
 
 | Module | Description | Status |
 |---|---|---|
-| Signal Studio | Signal generation and mathematical properties | Implemented |
-| LTI Lab | LTI systems and convolution | Implemented |
-| Fourier Lab | Fourier series and Fourier transforms | In Progress |
-| Sampling Lab | Sampling, aliasing and reconstruction | Planned |
-| Transform Explorer | Laplace and Z-transforms, poles and zeros | Planned |
+| **Signal Studio** | Signal generation, classification and mathematical properties | Implemented |
+| **Signal Operations Lab** | Signal transformations and operations | Implemented |
+| **LTI Lab** | LTI systems, system properties and interactive convolution | Implemented |
+| **Fourier Lab** | Fourier series, CTFT, DTFT, DFT, FFT and spectral analysis | Core Implemented · Refinements Planned |
+| **Sampling Lab** | Sampling theorem, aliasing and signal reconstruction | Planned |
+| **Transform Explorer** | Laplace and Z-transforms, ROC, poles, zeros and system analysis | Planned |
+
+### Development Philosophy
+
+SignalScope focuses on the mathematical and conceptual foundations of **Signals & Systems**.
+
+Rather than expanding into unrelated advanced DSP topics, the project aims to explore the core syllabus in greater depth through:
+
+- **Mathematical rigor:** Implementing fundamental concepts and algorithms with a focus on correctness.
+- **Interactive exploration:** Allowing users to manipulate signals, system parameters and transform representations.
+- **Visual learning:** Making abstract mathematical concepts easier to understand through meaningful visualizations.
+- **Advanced refinements:** Extending existing modules with deeper mathematical demonstrations, properties, comparisons and interactive experiments.
+- **Engineering quality:** Maintaining modular architecture, automated tests, documentation and a polished user interface.
+
+The goal is to build a comprehensive, interactive Signals & Systems laboratory — not merely a collection of static demonstrations.
 
 ## Technology Stack
 
