@@ -13,8 +13,8 @@ The project aims to bridge theoretical concepts with numerical implementation an
 | **Signal Studio** | Signal generation, classification and mathematical properties | Implemented |
 | **Signal Operations Lab** | Signal transformations and operations | Implemented |
 | **LTI Lab** | LTI systems, system properties and interactive convolution | Implemented |
-| **Fourier Lab** | Fourier series, CTFT, DTFT, DFT, FFT and spectral analysis | Core Implemented · Refinements Planned |
-| **Sampling Lab** | Sampling theorem, aliasing and signal reconstruction | Planned |
+| **Fourier Lab** | Fourier series, CTFT, DTFT, DFT, FFT and spectral analysis | Implemented |
+| **Sampling Lab** | Sampling theorem, aliasing and signal reconstruction | Implemented |
 | **Transform Explorer** | Laplace and Z-transforms, ROC, poles, zeros and system analysis | Planned |
 
 ### Development Philosophy
