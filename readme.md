@@ -15,7 +15,7 @@ The project aims to bridge theoretical concepts with numerical implementation an
 | **LTI Lab** | LTI systems, system properties and interactive convolution | Implemented |
 | **Fourier Lab** | Fourier series, CTFT, DTFT, DFT, FFT and spectral analysis | Implemented |
 | **Sampling Lab** | Sampling theorem, aliasing and signal reconstruction | Implemented |
-| **Transform Explorer** | Laplace and Z-transforms, ROC, poles, zeros and system analysis | Planned |
+| **Transform Explorer** | Laplace and Z-transforms, ROC, poles, zeros and system analysis | In Progress — Laplace + ROC Implemented |
 
 ### Development Philosophy
 
@@ -66,12 +66,34 @@ Run the application:
 streamlit run app.py
 ```
 
-## Development Philosophy
+### Laplace Transform & Region of Convergence
 
-- Implement mathematical algorithms from their underlying definitions wherever practical.
-- Validate numerical implementations against theoretical results and established libraries.
-- Maintain modular, testable code.
-- Document mathematical assumptions and numerical limitations.
+The Laplace module provides symbolic bilateral Laplace transform computation and explicit Region of Convergence (ROC) modelling.
+
+**Implemented features**
+- Symbolic bilateral Laplace transform using SymPy.
+- Explicit ROC representation:
+  - Right half-plane
+  - Left half-plane
+  - Vertical strip
+  - Entire complex plane
+- ROC membership and convergence checks.
+- ROC intersection operations.
+- Exponential signal ROC derivation.
+- ROC-aware Laplace transform properties:
+  - Linearity
+  - Time shifting
+  - Frequency shifting
+  - Time reversal
+  - Time multiplication
+- Validation to prevent numerically identifiable transform poles from lying inside the specified ROC.
+
+**Mathematical considerations**
+- A symbolic transform expression alone does not establish its convergence region.
+- ROC must be supplied explicitly when constructing a `LaplaceTransformResult`.
+- ROC boundaries are excluded.
+- Pole validation checks numerically identifiable poles; it does not constitute a general symbolic proof of transform convergence.
+- ROC intersections represent guaranteed common convergence regions and may be smaller than the actual ROC after pole-zero cancellation.
 
 ## Roadmap
 
